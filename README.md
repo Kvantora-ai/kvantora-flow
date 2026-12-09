@@ -4,6 +4,8 @@ Kvantora Flow — визуальный конструктор автоматиз
 
 [Открыть Flow в кабинете](https://app.kvantora.ai/app/automations) · [Что умеет Flow](https://kvantora.ai/products/activeapi) · [Документация](https://docs.kvantora.ai/automations)
 
+В [каталоге интеграций](https://kvantora.ai/integrations) — **788 сервисов**. В карточке сервиса можно проверить действия и события, а также условия подключения.
+
 ## Быстрый старт
 
 **Задача.** Подготовить черновик ответа на заявку и посмотреть результат в истории Flow.
