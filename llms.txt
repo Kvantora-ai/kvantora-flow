@@ -9,6 +9,8 @@
 - [Руководство по Flow](https://docs.kvantora.ai/automations.md): сценарии, подключение моделей, бюджет.
 - [Первый сценарий](https://docs.kvantora.ai/flow-first.md): триггер, модель, тест и история.
 
+- [Каталог интеграций](https://kvantora.ai/integrations): 788 сервисов, действия и события по каждому подключению.
+
 ## Сценарии и ИИ-агенты
 
 - [Триггеры](https://docs.kvantora.ai/flow-triggers.md): расписание, события и webhook.
